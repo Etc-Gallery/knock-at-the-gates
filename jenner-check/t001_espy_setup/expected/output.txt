@@ -1,0 +1,32 @@
+                          ICPSR 8451 Espy File -- sample records (Jenner compatibility bundle)
+
+ICPSR STUDY NUMBER-8451  CASE NUMBER  RACE OF OFFENDER  AGE AT EXECUTION      NAME OF OFFENDER  JURISDICTION OF EXECUTION   CRIME COMMITTED  METHOD OF EXECUTION  DATE: YEAR  OCCUPATION OF OFFENDER
+                   8451       900001             White                34  SMITH JOHN A                              State            Murder            Injection        1995         Flatboat Worker
+                   8451       900002             Black                41  DOE ROBERT                                State            Murder            Injection        1998                 Soldier
+                   8451       900003             White                29  BROWN MICHAEL                             State    Robbery-Murder            Injection        2001                Deserter
+                   8451       900004   Native American                55  TWO FEATHERS WILLIAM                      State            Murder              Hanging        1987        Navy Yard Worker
+                   8451       900005             Black                38  JOHNSON DAVID                             State            Murder            Injection        2003        Painter/Mechanic
+                   8451       900006          Hispanic                47  GARCIA CARLOS                             State  Housebrkng-Burgl            Injection        1992                 Soldier
+                   8451       900007             White                62  WILLIAMS EDWARD                           State            Murder            Injection        1965         Flatboat Worker
+                   8451       900008             Black                33  DAVIS ANTHONY                             State            Murder            Injection        2005        Navy Yard Worker
+                   8451       900009             White                44  MILLER JAMES                              State           Robbery                 Shot        1978        Painter/Mechanic
+                   8451       900010             Black                27  WILSON THOMAS                             State            Murder            Injection        1999                 Soldier
+
+                          ICPSR 8451 Espy File -- race and method of execution, sample records
+
+                                                   The FREQ Procedure
+
+                                              Cumulative    Cumulative
+RACE OF OFFENDER    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+White                       4     40.00            4        40.00
+Black                       4     40.00            8        80.00
+Native American             1     10.00            9        90.00
+Hispanic                    1     10.00           10       100.00
+
+                                                 Cumulative    Cumulative
+METHOD OF EXECUTION    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+Hanging                        1     10.00            1        10.00
+Shot                           1     10.00            2        20.00
+Injection                      8     80.00           10       100.00
