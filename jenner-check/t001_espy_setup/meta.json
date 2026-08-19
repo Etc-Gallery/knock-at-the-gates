@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_espy_setup",
+  "source_file": "data/interludes/how-we-kill/raw/espy/DS0001/08451-0001-Setup.sas",
+  "source_blob_sha": "5319c01b5c1965f68bbce4a3a2d41f9a45778a84",
+  "source_commit": "ed14833b66595fe8603aa9340a12f07ec4f1c372",
+  "notes": "ICPSR 8451 (Espy File, executions in the US 1608-2002) SAS data-definition setup: the repo's copy ships the PROC FORMAT block commented out and reads via INFILE \"file-specification\" (a placeholder path). Bundle uncomments the PROC FORMAT block verbatim, replaces INFILE with 10 fabricated fixed-width DATALINES records built to the file's own 73-column layout (V1 1-4 ... V21 71-73), and keeps INPUT/LABEL/FORMAT unchanged. Added PROC PRINT + PROC FREQ to exercise the formats against sample data. No real ICPSR record data used -- all names/dates/codes are fabricated."
+}
